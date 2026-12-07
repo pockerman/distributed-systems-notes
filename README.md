@@ -6,3 +6,4 @@ Each topic is a folder, numbered in the order the topics are read, with a folder
 
 - 1 Distributed Systems: distributed-systems.md
 - 2 Lesson  Caching: lesson-caching.md
+- 3 Lesson  distributed caching: lesson-distributed-caching.md
