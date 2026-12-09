@@ -9,4 +9,6 @@ Each topic is a folder, numbered in the order the topics are read, with a folder
 - 3 Lesson  Cache Coherence: lesson-cache-coherence.md
 - 4 Lesson  Cache Replacement: lesson-cache-replacement.md
 - 5 Lesson  Negative Caching: lesson-negative-caching.md
-- 6 Lesson  Distributed Caching: lesson-distributed-caching.md
+- 6 Lesson  Web Application Caching: lesson-web-application-caching.md
+- 7 Lesson  Distributed Caching: lesson-distributed-caching.md
+- 8 Lesson  Sidecar Pattern: lesson-sidecar-pattern.md

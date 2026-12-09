@@ -2,7 +2,7 @@
 
 ## Overview
 
-We have discussed various [caching methods](2026-01-20-Caching.md) and their trade-offs.
+We have discussed various in [[distributed-systems/lesson-caching/lesson-caching.md#Lesson: Caching]]  and their trade-offs.
 That discussion may have suggested that caching is only about real data. This need not be
 the case: we can also cache negative results, e.g. a request that returned `404 Not Found`. This is called negative caching.
 
