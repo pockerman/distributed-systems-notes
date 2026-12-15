@@ -81,10 +81,11 @@ Let's look, at a very high level, at the flow of a request coming from a client:
 In the example above, the traffic to our web server comes from the web application and the mobile application. As the number of users grows, hosting everything on a single server becomes infeasible.
 We can move the web application and the database to different servers, ending up with a configuration that has a web tier and a database tier.
 
-::: {.callout-note title="Remark"}
-One of the advantages of breaking a system apart is that it allows us to scale its parts independently.
-However, this does not come for free, and coordination between the parts is one of the problems we will need to solve.
-:::
+---
+> **Remark:** One of the advantages of breaking a system apart is that it allows us to scale its parts independently.
+> However, this does not come for free, and coordination between the parts is one of the problems we will need to solve.
+
+---
 
 <!-- TODO: add a figure of the updated design with separate web and database tiers. -->
 
@@ -106,7 +107,30 @@ The next lesson discusses the [core challenges](2026-03-09-part-2-Challenges.md)
 3. Alex Xu, _System Design Interview: An insider's guide_, ByteByteGo, 2020.
 4. <a href="https://www.designgurus.io/blog/4-basic-pillars-of-system-design">4 Basic Pillars of System Design: Scalability, Availability, Reliability, Performance</a>
 
-## Appendix: finding your IP address on Linux {.appendix}
+## Appendix: finding your IP address on Linux 
+
+In this appendix we will discuss how to find your IP address on a Linux machine. Before we do so let's discuss a bit what an IP actually is.
+
+
+We will distinguish in this course in private and public IPs.
+
+A public IP means:
+
+- The machine the IP corresponds to can be identified on the internet i.e. www.
+- A public IP must be unique across the entire web
+- Can be geo-located easily 
+
+On the other hand, a private IP means
+
+- Only a specified range of IPs can be used as private IPs
+- The machine that corresponds to the private IP is identified only in the private network
+- A private IP must be unique across the private network
+- Two different private networks can have the same set of private IPs
+- Machines connect to the public web using internet gateways
+
+---
+> **Remark** An AWS EC2 instance will have its public IP every time we start the machine. If we need this IP to remain fixed we need an Elastic IP.
+---
 
 There are various ways to find the IP address of a Linux machine, depending on whether you want your local (private) IP address or your public one.
 
@@ -136,7 +160,7 @@ hostname -I
 
 On older systems you can also use `ifconfig` (from the deprecated `net-tools` package).
 
-### Public IP address
+### Public vs private IP address
 
 The public IP address is the address of your router as seen from the internet. You can ask an external service for it (this requires an internet connection):
 
