@@ -19,3 +19,4 @@ Each topic is a folder, numbered in the order the topics are read, with a folder
 - 13 Lesson  Distributed Caching: lesson-distributed-caching.md
 - 14 Lesson  Sidecar Pattern: lesson-sidecar-pattern.md
 - 15 Lesson  Scalability Patterns for Distributed Systems: lesson-scalability-patterns-for-distributed-systems.md
+- 16 Lesson  API Gateways and Service Discovery: lesson-api-gateways-and-service-discovery.md
